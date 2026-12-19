@@ -2,6 +2,7 @@
   "name": "quiet-icons",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Stroke UI icons and colour file-type icons in the Quiet native style",
   "type": "module",
   "exports": {
@@ -10,7 +11,7 @@
     "./svelte/FileIcon.svelte": "./svelte/FileIcon.svelte",
     "./svg/*": "./svg/*"
   },
-  "files": ["src", "svelte", "svg"],
+  "files": ["src", "svelte", "svg", "LICENSE"],
   "scripts": {
     "build": "node scripts/build.ts"
   }
