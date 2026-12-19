@@ -41,3 +41,7 @@ npm run build
 ```
 
 Refresh `preview.png` by opening `preview.html` and taking a 2× screenshot at 1100 px wide.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
